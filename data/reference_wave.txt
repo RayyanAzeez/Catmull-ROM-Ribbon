@@ -1,0 +1,7 @@
+# Control points measured from the reference image (x spacing 1 unit).
+# Run with width ~0.1 to match the image.
+0,0
+1,0.667
+2,0
+3,1
+4,0
